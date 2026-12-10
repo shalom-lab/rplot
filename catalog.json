@@ -1,8 +1,8 @@
 {
   "name": "rplot",
   "description": "真实 SCI / 顶刊风格 ggplot2（及生态）科研图参考集；一文件一图；中文分类与标签。",
-  "updated": "2026-11-07",
-  "figure_count": 71,
+  "updated": "2026-12-10",
+  "figure_count": 69,
   "categories": [
     "临床分布",
     "分布展示",
@@ -495,24 +495,6 @@
       "data_type": "simulated"
     },
     {
-      "id": "ggplot-reference-12-01-stacked-proportions",
-      "file": "figures/ggplot-reference-12-01-stacked-proportions.png",
-      "title": "汽车气缸数与挡位堆叠比例图",
-      "source_url": "outputs/reference-12/01-stacked-proportions.png",
-      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/scripts/ggplot-figures.R",
-      "license": "项目自制 ggplot2 示例",
-      "category": "分布展示",
-      "tags": [
-        "堆叠比例",
-        "分类数据",
-        "mtcars"
-      ],
-      "multipanel": false,
-      "note_zh": "R 内置观测数据；用 ggplot2 绘制。对应数据和生成脚本保存在仓库 outputs/reference-12/ 与 scripts/ggplot-figures.R。仅作图型参考，不代表论文结果。",
-      "added": "2026-11-04",
-      "data_type": "R built-in observations"
-    },
-    {
       "id": "ggplot-reference-12-02-raincloud",
       "file": "figures/ggplot-reference-12-02-raincloud.png",
       "title": "鸢尾花萼片长度雨云图",
@@ -805,25 +787,6 @@
       ],
       "multipanel": false,
       "note_zh": "不用 factoextra/MASS 椭圆；chull 凸包，WebR 稳妥。",
-      "added": "2026-11-07"
-    },
-    {
-      "id": "webr-density-overlap-labs",
-      "file": "figures/webr-density-overlap-labs.png",
-      "title": "诊断分组重叠核密度图",
-      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-density-overlap-labs.png",
-      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-11-07.R",
-      "license": "MIT (original WebR demo)",
-      "category": "分布展示",
-      "tags": [
-        "密度图",
-        "重叠分布",
-        "血清标志物",
-        "诊断",
-        "核密度"
-      ],
-      "multipanel": false,
-      "note_zh": "不用 ggridges；geom_density 半透明叠加，WebR 可用。",
       "added": "2026-11-07"
     },
     {
