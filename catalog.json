@@ -1,8 +1,8 @@
 {
   "name": "rplot",
   "description": "真实 SCI / 顶刊风格 ggplot2（及生态）科研图参考集；一文件一图；中文分类与标签。",
-  "updated": "2026-12-10",
-  "figure_count": 69,
+  "updated": "2026-12-11",
+  "figure_count": 79,
   "categories": [
     "临床分布",
     "分布展示",
@@ -1320,6 +1320,196 @@
       "multipanel": false,
       "note_zh": "手写累积发生+geom_step；无 survival 包。",
       "added": "2026-11-07"
+    },
+    {
+      "id": "webr-spaghetti-visits",
+      "file": "figures/webr-spaghetti-visits.png",
+      "title": "症状评分纵向轨迹（面条图+组均值）",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-spaghetti-visits.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "临床分布",
+      "tags": [
+        "面条图",
+        "纵向数据",
+        "组均值",
+        "RCT",
+        "症状评分"
+      ],
+      "multipanel": false,
+      "note_zh": "细线为受试者轨迹，粗线为试验组均值；模拟 RCT 24 周随访。WebR 可用 ggplot2 复现。",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "webr-dca-netbenefit",
+      "file": "figures/webr-dca-netbenefit.png",
+      "title": "风险模型决策曲线（净获益）",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-dca-netbenefit.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "模型评估",
+      "tags": [
+        "决策曲线",
+        "净获益",
+        "阈值",
+        "风险模型",
+        "临床效用"
+      ],
+      "multipanel": false,
+      "note_zh": "决策曲线分析（DCA）：风险模型相对 treat-all / treat-none 的净获益。模拟数据。",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "webr-tornado-sensitivity",
+      "file": "figures/webr-tornado-sensitivity.png",
+      "title": "传播模型攻击率龙卷风敏感性图",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-tornado-sensitivity.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "流行病学",
+      "tags": [
+        "龙卷风图",
+        "敏感性分析",
+        "攻击率",
+        "传播模型",
+        "参数"
+      ],
+      "multipanel": false,
+      "note_zh": "单因素敏感性：各参数高低取值对攻击率的影响；虚线为基线 53%。模拟传播模型。",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "webr-epicurve-weekly",
+      "file": "figures/webr-epicurve-weekly.png",
+      "title": "单波疫情周病例流行曲线",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-epicurve-weekly.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "流行病学",
+      "tags": [
+        "流行曲线",
+        "周病例",
+        "暴发",
+        "传染病",
+        "柱状图"
+      ],
+      "multipanel": false,
+      "note_zh": "封闭队列单波暴发的周确诊数，按增长/高峰/下降着色。模拟数据。",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "webr-season-heatmap",
+      "file": "figures/webr-season-heatmap.png",
+      "title": "流感样病例月×年发病率热图",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-season-heatmap.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "流行病学",
+      "tags": [
+        "季节性",
+        "热图",
+        "发病率",
+        "哨点监测",
+        "流感样"
+      ],
+      "multipanel": false,
+      "note_zh": "哨点监测 ILI 月发病率热图，冬峰夏谷；含 2020–2021 抑制。模拟数据。",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "webr-polar-seasonality",
+      "file": "figures/webr-polar-seasonality.png",
+      "title": "呼吸道入院季节性极坐标玫瑰图",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-polar-seasonality.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "流行病学",
+      "tags": [
+        "极坐标",
+        "玫瑰图",
+        "季节性",
+        "入院",
+        "呼吸道"
+      ],
+      "multipanel": false,
+      "note_zh": "按月极坐标柱展示呼吸道入院均值，冬季高峰直观。模拟数据。",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "webr-ridge-biomarker",
+      "file": "figures/webr-ridge-biomarker.png",
+      "title": "疾病分期生物标志物密度山脊图",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-ridge-biomarker.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "分布展示",
+      "tags": [
+        "山脊图",
+        "密度",
+        "生物标志物",
+        "分期",
+        "分布"
+      ],
+      "multipanel": false,
+      "note_zh": "纯 ggplot2 手工堆叠密度（不依赖 ggridges），展示分期右移。模拟队列。",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "webr-interaction-response",
+      "file": "figures/webr-interaction-response.png",
+      "title": "治疗×生物标志物交互效应曲线",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-interaction-response.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "临床分布",
+      "tags": [
+        "交互作用",
+        "生物标志物",
+        "疗效",
+        "置信带",
+        "预测富集"
+      ],
+      "multipanel": false,
+      "note_zh": "基线标志物水平调节治疗效应；含 95% 带与个体点。模拟预测富集场景。",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "webr-comet-paired",
+      "file": "figures/webr-comet-paired.png",
+      "title": "治疗前后配对变化彗星图",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-comet-paired.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "临床分布",
+      "tags": [
+        "彗星图",
+        "配对",
+        "前后对比",
+        "疾病活动",
+        "箭头"
+      ],
+      "multipanel": false,
+      "note_zh": "每人一箭：基线→随访；向左表示改善。区别于哑铃图的箭头表达。模拟数据。",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "webr-gantt-protocol",
+      "file": "figures/webr-gantt-protocol.png",
+      "title": "临床试验方案访视甘特时间线",
+      "source_url": "https://raw.githubusercontent.com/shalom-lab/rplot/main/figures/webr-gantt-protocol.png",
+      "paper_or_site": "https://github.com/shalom-lab/rplot/blob/main/sources/webr-demos/generate_batch_2026-12-11.R",
+      "license": "MIT (original WebR demo)",
+      "category": "流行病学",
+      "tags": [
+        "甘特图",
+        "方案",
+        "访视",
+        "时间线",
+        "临床试验"
+      ],
+      "multipanel": false,
+      "note_zh": "从筛查到安全性随访的方案活动时间线（示意），含诱导/维持/PK 窗口。",
+      "added": "2026-12-11"
     }
   ]
 }
