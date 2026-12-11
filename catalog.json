@@ -2,7 +2,7 @@
   "name": "rplot",
   "description": "真实 SCI / 顶刊风格 ggplot2（及生态）科研图参考集；一文件一图；中文分类与标签。",
   "updated": "2026-12-11",
-  "figure_count": 75,
+  "figure_count": 88,
   "categories": [
     "临床分布",
     "分布展示",
@@ -1434,6 +1434,279 @@
       "multipanel": false,
       "note_zh": "从筛查到安全性随访的方案活动时间线（示意），含诱导/维持/PK 窗口。",
       "added": "2026-12-11"
+    },
+    {
+      "id": "nature-multiomics-dot-tracks",
+      "file": "figures/nature-multiomics-dot-tracks.png",
+      "title": "多组学可及性–表达–转录因子富集三联点图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-07234-1/MediaObjects/41586_2024_7234_Fig1_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41586-024-07234-1",
+      "license": "CC BY 4.0",
+      "category": "基因组学",
+      "tags": [
+        "多组学",
+        "点图",
+        "染色质可及性",
+        "基因表达",
+        "转录因子"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：Chromatin accessibility during human first-trimester neurodevelopment | Nature，Fig. 1f。原图矩形裁切，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "1f",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "nature-ldsc-celltype-trait-heatmap",
+      "file": "figures/nature-ldsc-celltype-trait-heatmap.png",
+      "title": "脑细胞类型 × 精神疾病 LDSC 富集热图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-024-07234-1/MediaObjects/41586_2024_7234_Fig5_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41586-024-07234-1",
+      "license": "CC BY 4.0",
+      "category": "热图",
+      "tags": [
+        "热图",
+        "LDSC",
+        "细胞类型",
+        "精神疾病",
+        "富集"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：同一篇 Nature 论文 Fig. 5a。原图矩形裁切并去掉外围面板编号，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "5a",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "cellchat-outgoing-patterns",
+      "file": "figures/cellchat-outgoing-patterns.png",
+      "title": "分泌细胞外向通讯模式冲积图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-021-21246-9/MediaObjects/41467_2021_21246_Fig3_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41467-021-21246-9",
+      "license": "CC BY 4.0",
+      "category": "相关分析",
+      "tags": [
+        "冲积图",
+        "细胞通讯",
+        "CellChat",
+        "外向信号",
+        "模式"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：Inference and analysis of cell-cell communication using CellChat | Nature Communications，Fig. 3g。原图矩形裁切，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "3g",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "cellchat-incoming-patterns",
+      "file": "figures/cellchat-incoming-patterns.png",
+      "title": "靶细胞内向通讯模式冲积图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-021-21246-9/MediaObjects/41467_2021_21246_Fig3_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41467-021-21246-9",
+      "license": "CC BY 4.0",
+      "category": "相关分析",
+      "tags": [
+        "冲积图",
+        "细胞通讯",
+        "CellChat",
+        "内向信号",
+        "模式"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：同一篇 Nature Communications 论文 Fig. 3h。原图矩形裁切，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "3h",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "cellchat-tgfb-hierarchy",
+      "file": "figures/cellchat-tgfb-hierarchy.png",
+      "title": "TGFβ 信号通路层级细胞通讯网络",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-021-21246-9/MediaObjects/41467_2021_21246_Fig2_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41467-021-21246-9",
+      "license": "CC BY 4.0",
+      "category": "相关分析",
+      "tags": [
+        "层级网络",
+        "细胞通讯",
+        "TGFβ",
+        "CellChat",
+        "信号通路"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：同一篇 Nature Communications 论文 Fig. 2 中 TGFβ 通路总览。原图矩形裁切并去掉外围面板编号，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "2",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "cellchat-ncwnt-hierarchy",
+      "file": "figures/cellchat-ncwnt-hierarchy.png",
+      "title": "ncWNT 信号通路层级细胞通讯网络",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-021-21246-9/MediaObjects/41467_2021_21246_Fig2_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41467-021-21246-9",
+      "license": "CC BY 4.0",
+      "category": "相关分析",
+      "tags": [
+        "层级网络",
+        "细胞通讯",
+        "ncWNT",
+        "CellChat",
+        "信号通路"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：同一篇 Nature Communications 论文 Fig. 2 中 ncWNT 通路。原图矩形裁切并去掉外围面板编号，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "2",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "cellchat-pathway-functional",
+      "file": "figures/cellchat-pathway-functional.png",
+      "title": "通路功能分类散点图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-021-21246-9/MediaObjects/41467_2021_21246_Fig2_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41467-021-21246-9",
+      "license": "CC BY 4.0",
+      "category": "多元分析",
+      "tags": [
+        "散点图",
+        "通路分类",
+        "细胞通讯",
+        "CellChat",
+        "功能分组"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：同一篇 Nature Communications 论文 Fig. 2 中通路功能分类。原图矩形裁切并去掉外围面板编号，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "2j",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "scirep-go-bp-treemap",
+      "file": "figures/scirep-go-bp-treemap.png",
+      "title": "GO 生物过程富集矩形树图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-023-43484-1/MediaObjects/41598_2023_43484_Fig1_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41598-023-43484-1",
+      "license": "CC BY 4.0",
+      "category": "基因组学",
+      "tags": [
+        "矩形树图",
+        "GO",
+        "生物过程",
+        "富集分析",
+        "通路"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：Scientific Reports，Fig. 1A。原图矩形裁切，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "1A",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "scirep-go-chord",
+      "file": "figures/scirep-go-chord.png",
+      "title": "GO 条目与基因弦图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-023-43484-1/MediaObjects/41598_2023_43484_Fig1_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41598-023-43484-1",
+      "license": "CC BY 4.0",
+      "category": "基因组学",
+      "tags": [
+        "弦图",
+        "GO",
+        "基因",
+        "富集分析",
+        "通路"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：同一篇 Scientific Reports 论文 Fig. 1 中的弦图。原图矩形裁切并去掉外围面板编号，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "1",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "scirep-hallmark-gsea-bubbles",
+      "file": "figures/scirep-hallmark-gsea-bubbles.png",
+      "title": "Hallmark 通路多剂量 GSEA 气泡图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-024-67916-8/MediaObjects/41598_2024_67916_Fig5_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41598-024-67916-8",
+      "license": "CC BY-NC-ND 4.0",
+      "category": "基因组学",
+      "tags": [
+        "气泡图",
+        "GSEA",
+        "Hallmark",
+        "通路",
+        "剂量"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：Scientific Reports，Fig. 5A。原图矩形裁切并去掉外围面板编号。许可为 CC BY-NC-ND 4.0，仅作参考，勿改编再分发。",
+      "added": "2026-12-11",
+      "source_panel": "5A",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "scirep-go-enrichment-circos",
+      "file": "figures/scirep-go-enrichment-circos.png",
+      "title": "GO 三类注释环形富集图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-023-35745-w/MediaObjects/41598_2023_35745_Fig3_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41598-023-35745-w",
+      "license": "CC BY 4.0",
+      "category": "基因组学",
+      "tags": [
+        "环形图",
+        "GO",
+        "富集分析",
+        "生物过程",
+        "分子功能"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：Scientific Reports，Fig. 3B。原图矩形裁切并去掉外围面板编号，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "3B",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "scirep-kegg-enrichment-circos",
+      "file": "figures/scirep-kegg-enrichment-circos.png",
+      "title": "KEGG 通路环形富集图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-023-35745-w/MediaObjects/41598_2023_35745_Fig3_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41598-023-35745-w",
+      "license": "CC BY 4.0",
+      "category": "基因组学",
+      "tags": [
+        "环形图",
+        "KEGG",
+        "富集分析",
+        "通路",
+        "差异基因"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：同一篇 Scientific Reports 论文 Fig. 3C。原图矩形裁切并去掉外围面板编号，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "3C",
+      "webr_status": "not-tested"
+    },
+    {
+      "id": "ng-nmf-factor-heatmap",
+      "file": "figures/ng-nmf-factor-heatmap.png",
+      "title": "空间转录组 NMF 因子与细胞类型相关热图",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41588-024-01819-2/MediaObjects/41588_2024_1819_Fig1_HTML.png",
+      "paper_or_site": "https://www.nature.com/articles/s41588-024-01819-2",
+      "license": "CC BY 4.0",
+      "category": "热图",
+      "tags": [
+        "热图",
+        "NMF",
+        "空间转录组",
+        "细胞类型",
+        "聚类"
+      ],
+      "multipanel": false,
+      "note_zh": "来源：Mapping spatially resolved transcriptomes in human and mouse pulmonary fibrosis | Nature Genetics，Fig. 1f。原图矩形裁切并去掉外围面板编号，未改动数据图形。CC BY 4.0。",
+      "added": "2026-12-11",
+      "source_panel": "1f",
+      "webr_status": "not-tested"
     }
   ]
 }
